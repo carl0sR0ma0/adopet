@@ -1,12 +1,41 @@
-# React + Vite
+# Adopet App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Projeto desenvolvido como parte de um processo de aprendizado para transformar uma aplicação em JavaScript para TypeScript, aplicando os principais conceitos de React com TS no dia a dia.
 
-Currently, two official plugins are available:
+Este repositório representa uma evolução prática no estudo de desenvolvimento frontend, com foco em segurança, organização e manutenção de código.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## 🚀 O que aprendi e apliquei
 
-## Expanding the ESLint configuration
+- Conversão de componentes de JavaScript para TypeScript
+- Tipagem de props, estados e funções
+- Criação e uso de interfaces e tipos reutilizáveis
+- Organização de projetos com React + TypeScript
+- Uso de contextos com tipagem mais segura
+- Boas práticas no desenvolvimento com React moderno
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Tecnologias utilizadas
+
+- React
+- TypeScript
+- Vite
+- CSS
+
+## 🔧 Como executar o projeto
+
+```bash
+npm install
+npm run dev
+```
+
+## 📌 Objetivo do projeto
+
+Esse projeto foi construído para mostrar, na prática, como a migração de JS para TS pode deixar o código mais robusto, legível e preparado para crescer.
+
+## 🌱 Aprendizado principal
+
+Além de desenvolver a interface do projeto, este estudo ajudou a fortalecer a compreensão sobre:
+
+- tipagem estática
+- redução de erros em tempo de desenvolvimento
+- melhor escalabilidade de aplicações React
+- organização de código com TypeScript
