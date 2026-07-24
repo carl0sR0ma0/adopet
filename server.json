@@ -92,6 +92,23 @@
       "phone": "3299999999",
       "city": "",
       "about": ""
+    },
+    {
+      "id": "5e4f",
+      "name": "Carlos",
+      "email": "cvpromao",
+      "password": "12345",
+      "confirmPassword": "12345",
+      "phone": "",
+      "city": "",
+      "about": ""
+    },
+    {
+      "id": "5b80",
+      "name": "Carlos Romao",
+      "email": "cvpromao@gmail.com",
+      "password": "12343",
+      "confirmPassword": "1234"
     }
   ]
 }

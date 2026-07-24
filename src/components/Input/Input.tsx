@@ -1,6 +1,12 @@
-import React from 'react';
+interface InputProps {
+	value: string;
+	onChange: (event: React.ChangeEvent<HTMLInputElement>) => void;
+	label: string;
+	type?: string;
+	placeholder?: string;
+}
 
-const Input = ({ type, placeholder, value, onChange, label }) => {
+const Input = ({ type, placeholder, value, onChange, label } : InputProps) => {
 	return (
 		<div className='flex flex-col justify-center items-center mb-4 w-full'>
 			<label className='text-lg text-gray-500'>{label}</label>
